@@ -1,0 +1,6 @@
+[skill]
+  skill_package = "popular-history-writing-guide.skill"
+  name = "popular-history-writing-guide"
+  description = "基于经典历史读物创作经验，提供完整的历史研究与素材准备、人物塑造与情节设计、语言风格打磨等方法论；适用于历史小说、人物传记、自媒体历史内容等创作场景"
+  project_name = "历史创作技能"
+  project_description = "通俗历史读物创作指导"
